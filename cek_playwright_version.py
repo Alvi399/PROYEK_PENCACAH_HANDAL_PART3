@@ -12,7 +12,7 @@ from playwright.sync_api import sync_playwright, TimeoutError as PlaywrightTimeo
 from urllib.parse import quote
 
 # === KONFIGURASI GROQ ===
-API_KEY = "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"
+API_KEY = ""
 GROQ_URL = "https://api.groq.com/openai/v1/chat/completions"
 MODEL_NAME = "llama-3.1-8b-instant"
 current_delay = 7 # Adjusted for 6000 TPM Limit (approx 75 rows/min)
